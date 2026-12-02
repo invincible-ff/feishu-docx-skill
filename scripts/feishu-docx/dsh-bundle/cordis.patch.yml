@@ -1,0 +1,28 @@
+- insert:
+    - id: feishu-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: feishu
+        transport: stdio
+        # ─────────────────────────────────────────────────────────────
+        # 使用前把下面三个占位符替换成你本机的真实路径：
+        #   command  = node.exe 的绝对路径（DSH 自带运行时或系统安装的 Node 均可）
+        #   args     = 本套件 src/mcp-server.mjs 的绝对路径
+        #   cwd      = 本套件所在目录（即 scripts/feishu-docx 的绝对路径）
+        #
+        # Windows 示例（注意用 / 或 \\ ，YAML 里单引号内反斜杠是字面量）：
+        #   command: 'C:/Users/<你>/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/node/bin/node.exe'
+        #   args: ['C:/Users/<你>/feishu-docx-skill/scripts/feishu-docx/src/mcp-server.mjs']
+        #   cwd:  'C:/Users/<你>/feishu-docx-skill/scripts/feishu-docx'
+        # ─────────────────────────────────────────────────────────────
+        command: '<NODE_EXE_绝对路径>'
+        args:
+          - '<src_mcp_server_mjs_绝对路径>'
+        cwd: '<scripts_feishu_docx_绝对路径>'
+        # 导入含图文档可能较慢，给足超时（默认 60 秒不够）
+        toolCallTimeoutMs: 300000
+        # 启动失败不阻断宿主本身，便于排查
+        failOnStartupError: false
+        reconnect:
+          enabled: true
+          maxAttempts: 10

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Feishu docs",
+    "description": "Read-only access to your own Feishu cloud documents: list the files in My Space, export a document to Markdown together with its images, and look up documents in a local index."
+  }
+}

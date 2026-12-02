@@ -1,0 +1,11 @@
+{
+  "_说明": "把本文件复制为 config.json（同目录），填入你自己的自建应用信息。config.json 不要提交到 Git，也不要发到聊天里。",
+  "appId": "cli_xxxxxxxxxxxxxxxx",
+  "appSecret": "填你的 App Secret",
+  "redirectUri": "http://localhost:3010/callback",
+  "callbackPort": 3010,
+  "tokenMode": "user",
+  "_tokenMode说明": "user = 用户身份（推荐，能访问你本人所有文件）；tenant = 应用身份（只能访问加过协作者的少量文档）",
+  "scope": "",
+  "_scope说明": "留空则使用应用后台已开通的权限；如需显式指定，用空格分隔多个 scope"
+}

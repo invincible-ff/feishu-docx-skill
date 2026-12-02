@@ -1,0 +1,14 @@
+# 凭据与本地状态（绝不能提交）
+config.json
+tokens.json
+.credentials*
+~/.feishu-mcp
+
+# 运行产物
+out/
+*.log
+
+# 依赖与系统文件
+node_modules/
+.DS_Store
+Thumbs.db

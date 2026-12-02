@@ -1,0 +1,19 @@
+{
+  "name": "@local/feishu-docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "飞书云文档只读管理工具（用户身份 OAuth）+ MCP stdio server",
+  "bin": {
+    "feishu-docs": "./src/cli.mjs"
+  },
+  "scripts": {
+    "auth": "node src/cli.mjs auth",
+    "list": "node src/cli.mjs list",
+    "index": "node src/cli.mjs index",
+    "mcp": "node src/mcp-server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
